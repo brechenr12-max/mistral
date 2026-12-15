@@ -1,0 +1,18 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+.venv
+
+# Build outputs
+dist
+build
+*.tsbuildinfo
+.nx
+
+# Python
+__pycache__
+*.pyc
+
+# Secrets / local env
+.env
